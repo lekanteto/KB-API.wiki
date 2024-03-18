@@ -12,7 +12,7 @@ SELECT climbs.name, climbs.setter_username, difficulty_grades.boulder_name, clim
 FROM climb_stats
 JOIN difficulty_grades ON difficulty_grades.difficulty=round(climb_stats.display_difficulty)
 JOIN climbs ON climbs.uuid=climb_stats.climb_uuid
-WHERE climb_stats.angle=40 AND climb_stats.ascensionist_count>50 AND climb_stats.difficulty_average<18 AND climb_stats.quality_average>2.9
+WHERE climb_stats.angle=40 AND climb_stats.ascensionist_count>50 AND climb_stats.difficulty_average BETWEEN 14 AND 18 AND climb_stats.quality_average>2.9
 ORDER BY climb_stats.quality_average DESC
 ```
 
