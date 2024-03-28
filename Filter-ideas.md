@@ -21,10 +21,7 @@
 - most repeats
 
 ```SQL
-SELECT 
-  name, setter_username, climb_stats.ascensionist_count, difficulty_grades.boulder_name AS grade, 
-  climb_stats.difficulty_average - round(climb_stats.difficulty_average) AS grade_deviation, 
-  climb_stats.quality_average
+SELECT climbs.uuid,  climbs.name, climbs.setter_username, climb_stats.ascensionist_count, difficulty_grades.boulder_name AS grade, climb_stats.difficulty_average - round(climb_stats.difficulty_average) AS grade_deviation, climb_stats.quality_average
 FROM climbs
 JOIN climb_stats on climb_stats.climb_uuid=climbs.uuid
 JOIN difficulty_grades on difficulty_grades.difficulty=round(climb_stats.difficulty_average)
@@ -47,7 +44,16 @@ WHERE
 	
 	climb_stats.ascensionist_count >= 5 AND    -- min num of ascents
 	
-	climbs.setter_username="kilterjackie"
+	climbs.setter_username="saphiab" AND  -- set by
+	
+	climbs.uuid NOT IN (SELECT ascents.climb_uuid FROM ascents) AND -- only or exclude my ascents
+	climbs.uuid NOT IN (SELECT bids.climb_uuid FROM bids)
+	
+	
 ORDER BY climb_stats.quality_average DESC, climb_stats.ascensionist_count DESC
 LIMIT 100
+```
+
+```Kotlin
+sqlEscapeString()
 ```
