@@ -199,6 +199,26 @@ GET https://api.kilterboardapp.com/v2/users/my_id
 Authorization: Bearer my_session_token
 ```
 
+
+## Save ascent
+```http
+POST https://kilterboardapp.com/ascents/save
+
+application/x-www-form-urlencoded
+
+uuid:         uuid4
+user_id:      myId
+climb_uuid:   uuid4 of climb
+angle:        40
+is_mirror:    0
+bid_count:    1
+quality:      3
+difficulty:   16
+is_benchmark: 0
+comment:      Test
+climbed_at:   2024-05-22 10:11:02.801000
+```
+
 # Dimensions 12x12 w/ kb
 x 0 - 144
 y 0 - 156
