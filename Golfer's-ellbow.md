@@ -1,7 +1,10 @@
 Dave MacLeod:
 
-1. Strengthen shoulders to reduce load on elbow
-    1. pull up, push up, ring excercises, front lever, flies, skin the cat
+1. Strengthen body
+    1. Pull up, push up, ring excercises, front lever, flies, skin the cat
+    2. **High** load excentrics or isometrics dayly
+    3. Change protocol if it does't work
+    4. Strengthen shoulders to reduce load on elbow
 
 Training for bouldering while dealing with golfer's elbow (medial epicondylitis) requires a careful approach to avoid exacerbating the injury. Here are some strategies to help you improve from V3 to V5 bouldering while managing your condition:
 
